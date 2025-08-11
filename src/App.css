@@ -1,38 +1,167 @@
-.App {
-  text-align: center;
+
+header {
+  height: 80px;
+  width: 100%;
+  background-color: aqua;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app_body {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 80px);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+aside {
+  height: 100%;
+  background-color: blanchedalmond;
+  width: 5vw;
+  transition: 0.5s ease-in-out;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+aside:hover {
+  width: 15vw;
+}
+
+main {
+  width: 95%;
+  padding: 18px 18px 0px 18px;
   display: flex;
   flex-direction: column;
+  gap: 10px;
+  height: 100%; 
+}
+
+.student_profile_card {
+  height: 200px;
+  width: 100%;
+  background-color: blueviolet;
+  border-radius: 6px;
+  flex-shrink: 0; 
+}
+
+.student_content {
+  display: flex;
+  width: 100%;
+  height: calc(100% - 210px);
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+  gap: 10px;
+}
+
+.student_content::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.student_left_content {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.student_right_content {
+  width:30%;
+  height: 100%;
+  background-color: cadetblue;
+  overflow-y: auto;
+   scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.student_right_content::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+.student_nav_tabs{
+  display: inline-block;
+}
+
+
+.student_nav_tabs nav{
+  max-width: 100%;
+  display: inline-block;
+  border-radius: 10px;
+  padding: 4px 15px 4px 4px;
+border: 1px solid #EDEDED;
+background: #F7F7F7;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.06);
+overflow-x: auto;
+white-space: nowrap;
+ scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.student_nav_tabs nav::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+.student_nav_tabs nav ul{
+  width: 100%;
+  /* display: inline-block; */
+  flex-direction: row;
+}
+
+.student_nav_tabs nav ul li .nav-link{
+  padding: 9px 13px;
+  color: #000;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+}
+
+
+.student_nav_tabs nav ul li .nav-link.active{
+box-shadow: 0 0 2px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 7px;
+background: #FFF;
+box-shadow: 0 0 2px 0 rgba(0, 0, 0, 0.25);
+color: #3425FF;
+font-size: 14px;
+font-weight: 800;
+}
+
+.student_left_top_content {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.student_left_top_content .student_left_top_icon_heading{
+  display: flex;
+  align-items: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.student_left_top_heading .heading{
+  font-size: 22px;
+font-style: normal;
+font-weight: 700;
+}
+
+.student_left_top_heading .description{
+  color: #575757;
+  font-size: 12px;
+font-style: normal;
+font-weight: 400;
+}
+
+.student_profile_nav_tabs nav ul{
+  flex-direction: row;
+  padding: 4px 0;
+}
+
+.student_profile_nav_tabs nav ul li .nav-link{
+  padding: 6px 16px;
+  font-weight: 400;
+    text-align: center;
+font-size: 13px;
+}
+
+.student_profile_nav_tabs nav ul li .nav-link.active{
+  background-color:  #3425FF ;
+  color: #fff;
+  border-radius: 20px;
+  text-align: center;
+font-size: 14px;
+
 }

@@ -1,0 +1,116 @@
+.student_payment_left_top_nav_content{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.student_left_top_icon_heading{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.student_payment_history_button button{
+    padding: 9px 16px;
+    border-radius: 6px;
+    display: flex;
+    gap: 5px;
+    border: 1px solid #D2D2D2;
+    background: #FBFBFB;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+    color: #252C32;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+.student_payment_left_bottom_content{
+    width: 100%;
+    background-color: white;
+    border-radius: 6px;
+    border: 1px solid #E6E4F0;
+}
+
+.student_payment_sub_tab{
+  width: 100%;
+  
+}
+
+.student_payment_sub_tab nav{
+  max-width: 100%;
+  /* display: inline-block; */
+  border-radius: 10px;
+  padding: 4px 15px 4px 4px;
+  border-bottom: 1px solid #E6E4F0 ;
+overflow-x: auto;
+white-space: nowrap;
+ scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.student_payment_sub_tab nav::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+
+.student_payment_sub_tab nav ul {
+      width: 100%;
+      gap: 5px;
+    flex-direction: row;
+}
+
+.student_payment_sub_tab nav ul li a{
+    padding: 9px 10px;
+}
+
+.student_payment_sub_tab nav ul li .nav-link{
+  color: grey;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.student_payment_sub_tab nav ul li .nav-link.active{
+  color: #3425FF;
+  font-weight: 700;
+  border-bottom: 1px solid #4876EE;
+}
+
+.student_payments_fee_payment_content{
+  width: 100%;
+  padding: 10px 100px;
+}
+
+
+
+.student_payment_mode_tab{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 93px;
+}
+
+.student_payments_mode_nav_tab nav ul{
+  flex-direction: row;
+  gap: 9px;
+  border-radius: 120px;
+  border:1px solid #D2D2D2;
+  background-color: #F7F7F7;
+  align-items: center;
+  padding: 4px;
+  white-space: nowrap;
+}
+
+.student_payments_mode_nav_tab nav ul li .nav-link{
+  padding: 7px 20px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #252C32;
+}
+
+.student_payments_mode_nav_tab nav ul li .nav-link.active{
+  border-radius: 110px;
+  background-color: #3425FF;
+  color: #FFF;
+  font-weight: 700;
+}
